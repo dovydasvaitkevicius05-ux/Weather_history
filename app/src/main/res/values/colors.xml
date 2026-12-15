@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sky_primary">#1E88E5</color>
+    <color name="sky_dark">#1565C0</color>
+    <color name="sky_light">#CFE8FA</color>
+    <color name="sky_bg">#EAF4FB</color>
+    <color name="sun">#FFB300</color>
+    <color name="text_dark">#0D2A3F</color>
+    <color name="text_muted">#5F7A8C</color>
+</resources>
